@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/session-ground-truth.sh",
+            "timeout": 20,
+            "statusMessage": "evergreen: board ground-truth (opt-in)"
+          }
+        ]
+      }
+    ]
+  }
+}

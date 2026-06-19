@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# Local Claude Code state (never commit a consumer's session state)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Plugin-generated output that belongs to the consuming repo, not here
+newsletter/issues/*.local.html
+
+# Node (only if a future script grows deps)
+node_modules/

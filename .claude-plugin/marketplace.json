@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "evergreen",
+  "owner": { "name": "Cloud Forest Analytics" },
+  "description": "Evergreen — self-maintenance + a weekly newsletter for any repo. This repository is both the plugin and its own marketplace.",
+  "plugins": [
+    {
+      "name": "evergreen",
+      "source": "./",
+      "description": "Keep any repo evergreen: a weekly newsletter (weekly-seedling) + start/end-of-day board & DORA hygiene. Zero infra.",
+      "license": "MIT",
+      "category": "automation",
+      "keywords": ["maintenance", "newsletter", "dora", "repo-hygiene"]
+    }
+  ]
+}

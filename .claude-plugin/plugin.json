@@ -1,0 +1,11 @@
+{
+  "name": "evergreen",
+  "displayName": "Evergreen",
+  "version": "0.1.0",
+  "description": "Give any repo the capability of self-maintenance with a weekly newsletter. GitHub-first research -> a default-cut editorial gate -> a self-contained HTML issue (the weekly-seedling), plus start/end-of-day board + DORA hygiene. Pure prompt + gh + bash; zero infrastructure.",
+  "author": { "name": "Cloud Forest Analytics" },
+  "homepage": "https://github.com/Cloud-Forest-Analytics/evergreen",
+  "repository": "https://github.com/Cloud-Forest-Analytics/evergreen",
+  "license": "MIT",
+  "keywords": ["maintenance", "newsletter", "dora", "repo-hygiene", "self-maintaining", "automation"]
+}
